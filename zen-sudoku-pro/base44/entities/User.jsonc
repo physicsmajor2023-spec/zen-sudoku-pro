@@ -1,0 +1,29 @@
+{
+  "name": "User",
+  "type": "object",
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "admin",
+        "user"
+      ],
+      "default": "user"
+    },
+    "subscription_status": {
+      "type": "string",
+      "enum": [
+        "free",
+        "active",
+        "cancelled"
+      ],
+      "default": "free",
+      "description": "User subscription status"
+    },
+    "subscription_expires": {
+      "type": "string",
+      "format": "date",
+      "description": "When the subscription expires"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "UserProgress",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email of the user"
+    },
+    "room_id": {
+      "type": "number",
+      "description": "Room number (1-100)"
+    },
+    "level_id": {
+      "type": "number",
+      "description": "Level number (1-100)"
+    },
+    "completed": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the level is completed"
+    },
+    "best_time": {
+      "type": "number",
+      "description": "Best completion time in seconds"
+    },
+    "board_state": {
+      "type": "string",
+      "description": "JSON string of current board state for resume"
+    }
+  },
+  "required": [
+    "user_email",
+    "room_id",
+    "level_id"
+  ]
+}
